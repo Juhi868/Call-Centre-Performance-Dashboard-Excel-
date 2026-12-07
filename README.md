@@ -1,4 +1,4 @@
-<img width="1773" height="805" alt="image" src="https://github.com/user-attachments/assets/96a00fb3-fa4c-4d19-bc7c-faee59a07493" /># Call Centre Performance Dashboard
+# Call Centre Performance Dashboard
 
 An interactive Excel dashboard that analyses 1,000 customer service calls handled by five representatives across three cities. I built it to turn a raw call log into a clear view of call volume, revenue, call handling and customer satisfaction, with the whole report filtering by representative through a single slicer.
 
